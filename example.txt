@@ -1,0 +1,3 @@
+Assembly report · sample 08
+Fixture A / clearance 0.4 mm
+Fixture B / clearance 0.6 mm
